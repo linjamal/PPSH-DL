@@ -1,0 +1,8 @@
+{
+  "name": "Remix Sistem Pemantauan Prestasi \u0026 Tugas PPSH UPNM",
+  "description": "Sistem pemantauan tugas, KPI, gerbang keputusan, dan analitik prestasi masa nyata Pusat Pembelajaran Sepanjang Hayat UPNM dengan papan pemuka peranan berhierarki (Pengarah, 2 Ketua Bahagian, 6 Penyelaras).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
